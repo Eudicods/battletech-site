@@ -93,3 +93,36 @@ However, the Branth Irregulars in the Free Worlds League purchased several of th
 
 | |fa-mech| BH-123K: `PDF <https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/Bo_Tat_BH-123K.pdf>`_, `MegaMekLab file <https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/mekfiles/Bo_Tat_BT-123K.blk>`_
 
+
+December 2026 - Massacre
+--------------------------------------------------------------------------------
+
+  This had to be the one.
+  This design surely had to be so awful that Jance could finally stop being 'Mech Design Engineering Lead', a totally pointless and time consuming role that the Chairman had created.... on top of their already full plate.
+
+  Fast, cheap rebuild of a captured Warhawk?
+  Easy, LRM-15s are basically the same weight and shape as ER PPCs.
+  Jance just had to make room in the torso for the ammo, but that was easy because the Chairman was too cheap to budget a replacement clan-spec XL engine, so the replacement Longbow engine left plenty of room in the frame.
+  Speed-tape a few rocket launchers on the torso to cover close range threats and surely it will be something the Chairman hates... right?!?
+
+Part of an experimental program to refit salvaged clan frames with the cheapest Periphery tech possible, the Massacre takes the venerable Warhawk and converts it to a missile boat.
+The extended range PPCs were replaced with LRM-15s; however this left the design vulnerable at short range, as the mech also could not move as fast with its new 255 fusion engine.
+As a result, the designers added forward and rear facing rocket launchers to provide emergency close range defense if enemy units got in under the reach of the LRMs.
+
+Described as 'a Longbow but worse' and 'dezgra', it is rumored that Clan Goliath Scorpion seekers lost a Trial of Possession for the prototype due to the devastating effect of almost 100 rockets hitting the challenging ‘Mech at once.
+Despite this success, the design was largely considered a death trap by pilots.
+
+| |fa-mech| Massacre: `PDF <https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/Massacre.pdf>`_, `MegaMekLab file <https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/mekfiles/Massacre.mtf>`_
+
+
+Christmas Bonus - Cooper CP-1
+--------------------------------------------------------------------------------
+
+  Ugh, this request came in at the same time as the Massacre prototype was finished, so Jance was stuck on another rebuild of a clan mech.
+  This one would *almost* be good if there was budget for double heat sinks.
+
+Designed as a Periphery clone of the Clan Snow Raven Starhawk, which was in turn a clone of the popular Hellbringer, the Cooper is remarkably over-armored and has far too few heat sinks.
+The Outworlds Alliance designers could not afford an XL engine, which drove many of the design decisions which ultimately lead to this design being abandoned in favor of more capable and supported designs.
+
+| |fa-mech| CP-1: `PDF <https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/Cooper_CP-1.pdf>`_, `MegaMekLab file <https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/mekfiles/Cooper_CP-1.mtf>`_
+
